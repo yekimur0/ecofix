@@ -1,0 +1,762 @@
+<!doctype html>
+<html lang="ru" class="page">
+  <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <meta name="theme-color" content="#111111" />
+  <title>title</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/vendor.css" />
+  <link rel="stylesheet" href="css/main.css" />
+  <script defer src="js/main.js"></script>
+</head>
+
+  <body class="page__body">
+    <header class="header">
+  <div class="container header__inner">
+    <a href="/" class="header__logo">
+      <img
+        src="img/logo.svg"
+        alt="EKOfix"
+        class="header__logo-icon"
+        width="160"
+        height="40"
+      />
+    </a>
+
+    <nav class="header__nav">
+      <ul class="header__nav-list list-reset">
+        <li><a href="/catalog.html" class="header__nav-link">Каталог</a></li>
+        <li><a href="/services.html" class="header__nav-link">Услуги</a></li>
+        <li><a href="/projects.html" class="header__nav-link">Проекты</a></li>
+        <li><a href="/about.html" class="header__nav-link">О компании</a></li>
+        <li><a href="/blog.html" class="header__nav-link">Блог</a></li>
+        <li><a href="/contacts.html" class="header__nav-link">Контакты</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__contacts">
+      <div class="header__phone-wrap">
+        <a href="tel:+74850000000" class="header__phone"
+          ><!-- typograf ignore:start -->+7 (485-00) 0-00-00<!-- typograf ignore:end --></a
+        >
+        <span class="header__worktime">пн-пт: 9:00–18:00</span>
+      </div>
+      <button
+        class="header__callback btn-reset"
+        type="button"
+        data-modal-path="consultation"
+      >
+        Заказать звонок
+      </button>
+    </div>
+
+    <button class="burger btn-reset" type="button" aria-label="Открыть меню">
+      <span class="burger__line"></span>
+    </button>
+  </div>
+</header>
+
+    <main class="main">
+      <!-- Hero Услуги -->
+      <section class="catalog-hero">
+        <div class="container">
+          <nav class="breadcrumbs">
+            <ul class="breadcrumbs__list list-reset">
+              <li class="breadcrumbs__item"><a href="/">Главная</a></li>
+              <li class="breadcrumbs__item">
+                <a href="/services.html">Услуги</a>
+              </li>
+              <li class="breadcrumbs__item">Проектирование</li>
+            </ul>
+          </nav>
+          <h1 class="catalog-hero__title">
+            Проектирование систем дымоудаления
+          </h1>
+          <div class="catalog-hero__stats">
+            <span class="catalog-hero__stat"
+              >Рабочая и проектная документация</span
+            >
+            <span class="catalog-hero__stat">BIM/IFC модели</span>
+            <span class="catalog-hero__stat">Расчёт по СП 7.13130</span>
+          </div>
+          <div class="catalog-hero__price-block">
+            <span class="catalog-hero__price">от 120 000 ₽</span>
+            <button
+              class="catalog-hero__btn btn-reset"
+              data-modal-path="consultation"
+            >
+              Заказать точный расчёт
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Что входит в услугу -->
+      <section class="service-include section">
+        <div class="container">
+          <h2 class="title__section">Что входит <span>в услугу</span></h2>
+          <div class="service-include__grid">
+            <div class="service-include__item service-include__item--green">
+              <span class="service-include__num">1</span>
+              <h3 class="service-include__name">Обмер существующего объекта</h3>
+              <p class="service-include__text">
+                Выезжаем на объект для проведения точных замеров, оценки
+                конструктивных особенностей здания и подготовки исходных данных
+                для проектирования системы дымоудаления
+              </p>
+            </div>
+            <div class="service-include__item">
+              <span class="service-include__num">2</span>
+              <h3 class="service-include__name">Расчёт площади дымовых окон</h3>
+              <p class="service-include__text">
+                Выполняем расчёт необходимой площади дымоудаления в соответствии
+                с требованиями нормативов и особенностями объекта для
+                обеспечения эффективного отвода дыма
+              </p>
+            </div>
+            <div class="service-include__item service-include__item--green">
+              <span class="service-include__num">3</span>
+              <h3 class="service-include__name">Разделы АР, ОВ, ЭОМ</h3>
+              <p class="service-include__text">
+                Разрабатываем необходимые разделы проектной документации,
+                включая архитектурные решения, отопление и вентиляцию, а также
+                электроснабжение и автоматизацию систем.
+              </p>
+            </div>
+            <div class="service-include__item">
+              <span class="service-include__num">4</span>
+              <h3 class="service-include__name">
+                BIM/IFC модель для проектировщика
+              </h3>
+              <p class="service-include__text">
+                Подготавливаем BIM/IFC модель для удобной интеграции проекта в
+                общую цифровую модель здания и дальнейшей работы смежных
+                специалистов
+              </p>
+            </div>
+            <div class="service-include__item service-include__item--green">
+              <span class="service-include__num">5</span>
+              <h3 class="service-include__name">
+                Печати и подписи, передача заказчику
+              </h3>
+              <p class="service-include__text">
+                Формируем полный комплект проектной документации с необходимыми
+                подписями и печатями, готовый для согласования и реализации
+              </p>
+            </div>
+            <div class="service-include__item">
+              <span class="service-include__num">6</span>
+              <h3 class="service-include__name">Согласование с ГПН</h3>
+              <p class="service-include__text">
+                При необходимости сопровождаем процесс согласования проекта с
+                Государственным пожарным надзором и консультируем по всем
+                вопросам
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA баннер (Комплексный проект) -->
+      <section class="cta-banner section">
+        <div class="container">
+          <div class="cta-banner__inner">
+            <div class="cta-banner__image">
+              <img src="img/cta-bg.jpg" alt="Продукция" loading="lazy" />
+            </div>
+            <div class="cta-banner__content">
+              <h2 class="cta-banner__title">Комплексный проект под ключ</h2>
+              <p class="cta-banner__text">
+                Все 4 услуги в одном договоре — минус согласования
+              </p>
+              <form class="cta-banner__form" action="#">
+                <input
+                  class="cta-banner__input input-reset"
+                  type="text"
+                  placeholder="Имя*"
+                  required
+                />
+                <input
+                  class="cta-banner__input input-reset"
+                  type="tel"
+                  placeholder="+7 (___) ___-__-__*"
+                  required
+                />
+                <div class="cta-banner__file">
+                  <label class="cta-banner__file-label">
+                    <input type="file" class="visually-hidden" />
+                    <span class="cta-banner__file-btn">
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 16 16"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M13.5 8V11.5C13.5 12.6046 12.6046 13.5 11.5 13.5H4.5C3.39543 13.5 2.5 12.6046 2.5 11.5V8M11 5L8 2M8 2L5 5M8 2V10"
+                          stroke="currentColor"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                      </svg>
+                      Прикрепите файл с ТЗ
+                    </span>
+                  </label>
+                </div>
+                <div class="cta-banner__bottom">
+                  <label class="cta-banner__agree">
+                    <input type="checkbox" required />
+                    <span
+                      >Отправляя форму, вы даёте согласие на обработку
+                      <a href="#">персональных данных</a></span
+                    >
+                  </label>
+                  <button class="cta-banner__submit btn-reset" type="submit">
+                    Запросить расчёт
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="seo section">
+        <div class="container">
+          <h2 class="title__section">CEO-<span>текст</span></h2>
+          <div class="seo__content">
+            <p>
+              Есть над чем задуматься: тщательные исследования конкурентов
+              неоднозначны и будут смешаны с не уникальными данными до степени
+              совершенной неузнаваемости, из-за чего возрастает их статус
+              бесполезности. Но диаграммы связей формируют глобальную
+              экономическую сеть и при этом — представлены в исключительно
+              положительном свете. Повседневная практика показывает, что
+              глубокий уровень погружения является качественно новой ступенью
+              прогресса профессионального сообщества. Не следует, однако,
+              забывать, что постоянный количественный рост и сфера нашей
+              активности является качественно новой ступенью вывода текущих
+              активов. Высокий уровень вовлечения представителей целевой
+              аудитории является четким доказательством простого факта:
+              экономическая повестка сегодняшнего дня играет важную роль в
+              формировании глубокомысленных рассуждений. Однозначно, действия
+              представителей оппозиции и по сей день остаются уделом либералов,
+              которые жаждут быть описаны максимально подробно.
+            </p>
+            <p>
+              Противоположная точка зрения подразумевает, что независимые
+              государства и по сей день остаются уделом либералов, которые
+              жаждут быть призваны к ответу. Но экономическая повестка
+              сегодняшнего дня говорит о возможностях новых принципов
+              формирования материально-технической и кадровой базы. Современные
+              технологии достигли такого уровня, что курс на
+              социально-ориентированный национальный проект однозначно фиксирует
+              необходимость поэтапного и последовательного развития общества. В
+              целом, конечно, высококачественный прототип будущего проекта
+              играет важную роль в формировании стандартных подходов. В своём
+              стремлении повысить качество жизни, они забывают, что
+              синтетическое тестирование требует от нас анализа поставленных
+              обществом задач. Есть над чем задуматься: тщательные исследования
+              конкурентов преданы социально-демократической анафеме.
+            </p>
+            <p>
+              Значимость этих проблем настолько очевидна, что
+              социально-экономическое развитие, в своём классическом
+              представлении, допускает внедрение дальнейших направлений
+              развития. В своём стремлении улучшить пользовательский опыт мы
+              упускаем, что акционеры крупнейших компаний, инициированные
+              исключительно синтетически, описаны максимально подробно.
+              Предварительные выводы неутешительны: перспективное планирование
+              выявляет срочную потребность новых предложений.
+            </p>
+            <p>
+              В целом, конечно, начало повседневной работы по формированию
+              позиции способствует повышению качества системы массового участия!
+              А ещё стремящиеся вытеснить традиционное производство,
+              нанотехнологии обнародованы.
+            </p>
+            <p>
+              В своём стремлении улучшить пользовательский опыт мы упускаем, что
+              непосредственные участники технического прогресса формируют
+              глобальную экономическую сеть и при этом — смешаны с не
+              уникальными данными до степени совершенной неузнаваемости, из-за
+              чего возрастает их статус бесполезности. Противоположная точка
+              зрения подразумевает, что действия представителей оппозиции в
+              равной степени предоставлены сами себе. Банальные, но
+              неопровержимые выводы, а также ключевые особенности структуры
+              проекта функционально разнесены на независимые элементы.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Реализованные проекты -->
+      <section class="projects section">
+        <div class="container">
+          <div class="projects__head">
+            <h2 class="title__section">Реализованные <span>проекты</span></h2>
+            <a href="/projects.html" class="btn-outline">Все проекты</a>
+          </div>
+          <div class="projects__slider-wrap">
+            <div class="projects__slider swiper">
+              <div class="swiper-wrapper">
+                <!-- Слайд 1 -->
+                <div class="swiper-slide">
+                  <div class="projects__item">
+                    <div class="projects__image">
+                      <img
+                        src="img/project-image.webp"
+                        alt="Электродепо Митино"
+                        loading="lazy"
+                      />
+                    </div>
+                    <div class="projects__card">
+                      <div class="projects__card-top">
+                        <span class="projects__location">г. Москва</span>
+                        <span class="projects__date">Декабрь 2017</span>
+                      </div>
+                      <h3 class="projects__name">Электродепо «МИТИНО»</h3>
+                      <p class="projects__text">
+                        Электродепо «Митино» — электродепо Московского
+                        метрополитена. Комплексная поставка автоматики для люков
+                        дымоудаления и проветривания
+                      </p>
+                      <div class="projects__card-bottom">
+                        <a href="#" class="projects__more btn-reset"
+                          >Подробнее →</a
+                        >
+                        <div class="projects__nav">
+                          <button
+                            class="projects__nav-btn projects__nav-btn--prev btn-reset"
+                          >
+                            <svg
+                              width="16"
+                              height="16"
+                              viewBox="0 0 16 16"
+                              fill="none"
+                            >
+                              <path
+                                d="M10 12l-4-4 4-4"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                          </button>
+                          <button
+                            class="projects__nav-btn projects__nav-btn--next btn-reset"
+                          >
+                            <svg
+                              width="16"
+                              height="16"
+                              viewBox="0 0 16 16"
+                              fill="none"
+                            >
+                              <path
+                                d="M6 4l4 4-4 4"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="swiper-slide">
+                  <div class="projects__item">
+                    <div class="projects__image">
+                      <img
+                        src="img/project-image.webp"
+                        alt="Электродепо Митино"
+                        loading="lazy"
+                      />
+                    </div>
+                    <div class="projects__card">
+                      <div class="projects__card-top">
+                        <span class="projects__location">г. Москва</span>
+                        <span class="projects__date">Декабрь 2017</span>
+                      </div>
+                      <h3 class="projects__name">Электродепо «МИТИНО»</h3>
+                      <p class="projects__text">
+                        Электродепо «Митино» — электродепо Московского
+                        метрополитена. Комплексная поставка автоматики для люков
+                        дымоудаления и проветривания
+                      </p>
+                      <div class="projects__card-bottom">
+                        <a href="#" class="projects__more btn-reset"
+                          >Подробнее →</a
+                        >
+                        <div class="projects__nav">
+                          <button
+                            class="projects__nav-btn projects__nav-btn--prev btn-reset"
+                          >
+                            <svg
+                              width="16"
+                              height="16"
+                              viewBox="0 0 16 16"
+                              fill="none"
+                            >
+                              <path
+                                d="M10 12l-4-4 4-4"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                          </button>
+                          <button
+                            class="projects__nav-btn projects__nav-btn--next btn-reset"
+                          >
+                            <svg
+                              width="16"
+                              height="16"
+                              viewBox="0 0 16 16"
+                              fill="none"
+                            >
+                              <path
+                                d="M6 4l4 4-4 4"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                              />
+                            </svg>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- Другие слайды можно добавить аналогично -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Нормативные документы -->
+      <section class="docs section">
+        <div class="container">
+          <div class="docs__head">
+            <h2 class="title__section">Нормативные <span>документы</span></h2>
+            <a href="#" class="btn-outline">Смотреть все</a>
+          </div>
+          <div class="docs__grid">
+            <div class="docs__item">
+              <div class="docs__card">
+                <div class="docs__image">
+                  <img src="img/docs/cert-1.jpg" alt="Сертификат" />
+                  <div class="docs__actions">
+                    <a href="#" class="docs__download btn-reset" download
+                      ><img src="img/icons/download.svg" alt=""
+                    /></a>
+                    <a href="#" class="docs__view btn-reset"
+                      ><img src="img/icons/file.svg" alt=""
+                    /></a>
+                  </div>
+                </div>
+                <span class="docs__name">Сертификат название</span>
+              </div>
+            </div>
+            <div class="docs__item">
+              <div class="docs__card">
+                <div class="docs__image">
+                  <img src="img/docs/cert-1.jpg" alt="Сертификат" />
+                  <div class="docs__actions">
+                    <a href="#" class="docs__download btn-reset" download
+                      ><img src="img/icons/download.svg" alt=""
+                    /></a>
+                    <a href="#" class="docs__view btn-reset"
+                      ><img src="img/icons/file.svg" alt=""
+                    /></a>
+                  </div>
+                </div>
+                <span class="docs__name">Сертификат название</span>
+              </div>
+            </div>
+            <div class="docs__item">
+              <div class="docs__card">
+                <div class="docs__image">
+                  <img src="img/docs/cert-1.jpg" alt="Сертификат" />
+                  <div class="docs__actions">
+                    <a href="#" class="docs__download btn-reset" download
+                      ><img src="img/icons/download.svg" alt=""
+                    /></a>
+                    <a href="#" class="docs__view btn-reset"
+                      ><img src="img/icons/file.svg" alt=""
+                    /></a>
+                  </div>
+                </div>
+                <span class="docs__name">Сертификат название</span>
+              </div>
+            </div>
+            <div class="docs__item">
+              <div class="docs__card">
+                <div class="docs__image">
+                  <img src="img/docs/cert-1.jpg" alt="Сертификат" />
+                  <div class="docs__actions">
+                    <a href="#" class="docs__download btn-reset" download
+                      ><img src="img/icons/download.svg" alt=""
+                    /></a>
+                    <a href="#" class="docs__view btn-reset"
+                      ><img src="img/icons/file.svg" alt=""
+                    /></a>
+                  </div>
+                </div>
+                <span class="docs__name">Сертификат название</span>
+              </div>
+            </div>
+            <div class="docs__item">
+              <div class="docs__card">
+                <div class="docs__image">
+                  <img src="img/docs/cert-1.jpg" alt="Сертификат" />
+                  <div class="docs__actions">
+                    <a href="#" class="docs__download btn-reset" download
+                      ><img src="img/icons/download.svg" alt=""
+                    /></a>
+                    <a href="#" class="docs__view btn-reset"
+                      ><img src="img/icons/file.svg" alt=""
+                    /></a>
+                  </div>
+                </div>
+                <span class="docs__name">Сертификат название</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="faq section">
+        <div class="container">
+          <h2 class="title__section">Часто задаваемые <span>вопросы</span></h2>
+          <ul class="faq__list list-reset">
+            <li class="faq__item">
+              <button class="faq__question btn-reset" type="button">
+                Какие сертификаты у вашего оборудования?
+              </button>
+              <div class="faq__answer">
+                <p>
+                  Безусловно, глубокий уровень погружения является качественно
+                  новой ступенью своевременного выполнения сверхзадачи. Ясность
+                  нашей позиции очевидна: выбранный нами инновационный путь
+                  способствует повышению качества своевременного выполнения
+                  сверхзадачи. В своём стремлении улучшить пользовательский опыт
+                  мы упускаем, что сторонники тоталитаризма в науке, превозмогая
+                  сложившуюся непростую экономическую ситуацию, призваны к
+                  ответу.
+                </p>
+              </div>
+            </li>
+            <li class="faq__item">
+              <button class="faq__question btn-reset" type="button">
+                Какие сертификаты у вашего оборудования?
+              </button>
+              <div class="faq__answer">
+                <p>Ответ на вопрос о сертификатах.</p>
+              </div>
+            </li>
+            <li class="faq__item">
+              <button class="faq__question btn-reset" type="button">
+                Какие сертификаты у вашего оборудования?
+              </button>
+              <div class="faq__answer">
+                <p>Ответ на вопрос о сертификатах.</p>
+              </div>
+            </li>
+            <li class="faq__item">
+              <button class="faq__question btn-reset" type="button">
+                Какие сертификаты у вашего оборудования?
+              </button>
+              <div class="faq__answer">
+                <p>Ответ на вопрос о сертификатах.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="cta-project section">
+        <div class="container">
+          <div class="cta-banner__inner">
+            <div class="cta-banner__content">
+              <h2 class="cta-banner__title">Нужна консультация по проекту?</h2>
+              <p class="cta-banner__text">
+                Свяжемся в течение 30 минут в рабочее время и поможем с подбором
+                решения
+              </p>
+              <form class="cta-banner__form" action="#">
+                <input
+                  class="cta-banner__input input-reset"
+                  type="text"
+                  placeholder="Имя*"
+                  required
+                />
+                <input
+                  class="cta-banner__input input-reset"
+                  type="tel"
+                  placeholder="+7 (___) ___-__-__*"
+                  required
+                />
+                <div class="cta-banner__bottom">
+                  <label class="cta-banner__agree">
+                    <input type="checkbox" required />
+                    <span
+                      >Отправляя форму, вы даёте согласие на обработку
+                      <a href="#">персональных данных</a></span
+                    >
+                  </label>
+                  <button
+                    class="cta-banner__submit cta-banner__submit--white btn-reset"
+                    type="submit"
+                  >
+                    Перезвонить
+                  </button>
+                </div>
+              </form>
+            </div>
+            <div class="cta-banner__image">
+              <img
+                src="img/cta-project-bg.jpg"
+                alt="Консультация"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__col footer__col--logo">
+      <a href="/" class="footer__logo">
+        <img
+          src="img/logo.svg"
+          alt="EKOfix"
+          class="footer__logo-icon"
+          width="160"
+          height="40"
+        />
+      </a>
+      <div class="footer__contacts">
+        <a href="tel:+74950000000" class="footer__phone">+7 495 000-00-00</a>
+        <a href="mailto:info@ekofix.ru" class="footer__email">info@ekofix.ru</a>
+        <button class="footer__callback btn-reset" type="button">
+          Заказать звонок
+        </button>
+      </div>
+    </div>
+
+    <nav class="footer__col">
+      <span class="footer__col-title">Каталог</span>
+      <ul class="footer__nav list-reset">
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer__col">
+      <span class="footer__col-title">Услуги</span>
+      <ul class="footer__nav list-reset">
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer__col">
+      <span class="footer__col-title">О компании</span>
+      <ul class="footer__nav list-reset">
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer__col">
+      <span class="footer__col-title">Контакты</span>
+      <ul class="footer__nav list-reset">
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <span class="footer__copy">© 2026 Ekofix Engineering</span>
+      <a href="#" class="footer__policy">Политика конфиденциальности</a>
+    </div>
+  </div>
+</footer>
+ <div class="modal" id="consultation">
+  <div class="modal__overlay">
+    <div class="modal__container">
+      <button
+        class="btn-reset modal__close"
+        aria-label="Закрыть модальное окно"
+      ></button>
+      <div class="modal__content">
+        <h2 class="modal__title">Нужна консультация?</h2>
+        <p class="modal__text">
+          Свяжемся в течение 30 минут в рабочее время и поможем с подбором
+          решения
+        </p>
+        <form class="modal__form" action="#">
+          <input
+            class="modal__input input-reset"
+            type="text"
+            placeholder="Имя*"
+            required
+          />
+          <input
+            class="modal__input input-reset"
+            type="tel"
+            placeholder="+7 (___) ___-__-__*"
+            required
+          />
+          <div class="modal__bottom">
+            <label class="modal__agree">
+              <input type="checkbox" required />
+              <span
+                >Отправляя форму, вы даёте согласие на обработку
+                <a href="#">персональных данных</a></span
+              >
+            </label>
+            <button class="modal__submit btn-reset" type="submit">
+              Получить консультацию
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+  </body>
+</html>

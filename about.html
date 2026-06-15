@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="ru" class="page">
+  <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <meta name="theme-color" content="#111111" />
+  <title>title</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/vendor.css" />
+  <link rel="stylesheet" href="css/main.css" />
+  <script defer src="js/main.js"></script>
+</head>
+
+  <body class="page__body">
+    <header class="header">
+  <div class="container header__inner">
+    <a href="/" class="header__logo">
+      <img
+        src="img/logo.svg"
+        alt="EKOfix"
+        class="header__logo-icon"
+        width="160"
+        height="40"
+      />
+    </a>
+
+    <nav class="header__nav">
+      <ul class="header__nav-list list-reset">
+        <li><a href="/catalog.html" class="header__nav-link">Каталог</a></li>
+        <li><a href="/services.html" class="header__nav-link">Услуги</a></li>
+        <li><a href="/projects.html" class="header__nav-link">Проекты</a></li>
+        <li><a href="/about.html" class="header__nav-link">О компании</a></li>
+        <li><a href="/blog.html" class="header__nav-link">Блог</a></li>
+        <li><a href="/contacts.html" class="header__nav-link">Контакты</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__contacts">
+      <div class="header__phone-wrap">
+        <a href="tel:+74850000000" class="header__phone"
+          ><!-- typograf ignore:start -->+7 (485-00) 0-00-00<!-- typograf ignore:end --></a
+        >
+        <span class="header__worktime">пн-пт: 9:00–18:00</span>
+      </div>
+      <button
+        class="header__callback btn-reset"
+        type="button"
+        data-modal-path="consultation"
+      >
+        Заказать звонок
+      </button>
+    </div>
+
+    <button class="burger btn-reset" type="button" aria-label="Открыть меню">
+      <span class="burger__line"></span>
+    </button>
+  </div>
+</header>
+
+    <main class="main">
+      <!-- Hero О компании -->
+      <section class="catalog-hero">
+        <div class="container">
+          <nav class="breadcrumbs">
+            <ul class="breadcrumbs__list list-reset">
+              <li class="breadcrumbs__item"><a href="/">Главная</a></li>
+              <li class="breadcrumbs__item">О компании</li>
+            </ul>
+          </nav>
+          <h1 class="catalog-hero__title">
+            20 лет на рынке систем дымоудаления и зенитных фонарей
+          </h1>
+          <div class="catalog-hero__stats">
+            <span class="catalog-hero__stat">От проектирования до монтажа</span>
+            <span class="catalog-hero__stat">1500+ объектов</span>
+            <span class="catalog-hero__stat">МЧС-сертификация</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Статистика карточками -->
+      <section class="about-stats section">
+        <div class="container">
+          <div class="hero__stats-list">
+            <div class="hero__stats-item hero__stats-item--green">
+              <span class="hero__stats-value">12+</span>
+              <span class="hero__stats-label">лет на рынке</span>
+            </div>
+            <div class="hero__stats-item">
+              <span class="hero__stats-value">2000+</span>
+              <span class="hero__stats-label">сданных объектов</span>
+            </div>
+            <div class="hero__stats-item hero__stats-item--green">
+              <span class="hero__stats-value">5 лет</span>
+              <span class="hero__stats-label">гарантия на продукцию</span>
+            </div>
+            <div class="hero__stats-item">
+              <span class="hero__stats-value">5 000 м²</span>
+              <span class="hero__stats-label">собственного производства</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Блок полного цикла -->
+      <section class="cycle section">
+        <div class="container">
+          <h2 class="title__section"><span>Услуги</span> полного цикла</h2>
+          <div class="cycle__list">
+            <!-- Производство -->
+            <div class="cycle__item cycle__item--blue">
+              <div class="cycle__content">
+                <h3 class="cycle__name">Собственное производство</h3>
+                <p class="cycle__text">
+                  Изготовление светопрозрачных конструкций по индивидуальным
+                  проектам с соблюдением строгих технических требований.
+                  Гибкость в сроках изготовления и ценообразовании.
+                </p>
+                <ul class="cycle__features list-reset">
+                  <li>
+                    <strong>Условия от производителя</strong>
+                    <span
+                      >Минимальные цены, короткие сроки поставки от 3 дней</span
+                    >
+                  </li>
+                  <li>
+                    <strong>Уникальность изделий</strong>
+                    <span
+                      >Возможность использования заполнения из монолитного
+                      поликарбоната и стеклопакета (триплекс)</span
+                    >
+                  </li>
+                </ul>
+                <a href="#" class="cycle__more btn-reset">Подробнее →</a>
+              </div>
+              <div class="cycle__image">
+                <img
+                  src="img/cycle/production.jpg"
+                  alt="Производство"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+
+            <!-- Проектирование -->
+            <div class="cycle__item">
+              <div class="cycle__image">
+                <img
+                  src="img/cycle/project.jpg"
+                  alt="Проектирование"
+                  loading="lazy"
+                />
+              </div>
+              <div class="cycle__content">
+                <h3 class="cycle__name">Проектирование</h3>
+                <p class="cycle__text">
+                  Разработка проектов светопрозрачных конструкций, включая
+                  зенитные фонари и люки дымоудаления. Индивидуальные решения,
+                  ориентированные на высокую эффективность и надежность, с
+                  учетом всех строительных норм и стандартов.
+                </p>
+                <a href="#" class="cycle__more btn-reset">Подробнее →</a>
+              </div>
+            </div>
+
+            <!-- Монтаж -->
+            <div class="cycle__item">
+              <div class="cycle__content">
+                <h3 class="cycle__name">Монтаж</h3>
+                <p class="cycle__text">
+                  Установка светопрозрачных конструкций, включая зенитные фонари
+                  и люки дымоудаления. Обеспечение высокой скорости и точности
+                  монтажа, что гарантирует долгосрочную эксплуатацию и
+                  безопасность.
+                </p>
+                <a href="#" class="cycle__more btn-reset">Подробнее →</a>
+              </div>
+              <div class="cycle__image">
+                <img src="img/cycle/install.jpg" alt="Монтаж" loading="lazy" />
+              </div>
+            </div>
+
+            <!-- Сервис и ТО -->
+            <div class="cycle__item">
+              <div class="cycle__image">
+                <img
+                  src="img/cycle/service.jpg"
+                  alt="Сервис и ТО"
+                  loading="lazy"
+                />
+              </div>
+              <div class="cycle__content">
+                <h3 class="cycle__name">Сервис и ТО</h3>
+                <p class="cycle__text">
+                  Сервисное и техническое обслуживание светопрозрачных
+                  конструкций и зенитных фонарей, продлевающее срок службы
+                  установленных систем. Регулярное обслуживание для обеспечения
+                  бесперебойной работы.
+                </p>
+                <a href="#" class="cycle__more btn-reset">Подробнее →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA баннер -->
+      <section class="cta-banner section">
+        <div class="container">
+          <div class="cta-banner__inner">
+            <div class="cta-banner__image">
+              <img src="img/cta-bg.jpg" alt="Продукция" loading="lazy" />
+            </div>
+            <div class="cta-banner__content">
+              <h2 class="cta-banner__title">
+                Закажите продукцию для вашего объекта
+              </h2>
+              <p class="cta-banner__text">
+                Свяжемся в течение 30 минут в рабочее время и поможем с подбором
+                решения
+              </p>
+              <form class="cta-banner__form" action="#">
+                <input
+                  class="cta-banner__input input-reset"
+                  type="text"
+                  placeholder="Имя*"
+                  required
+                />
+                <input
+                  class="cta-banner__input input-reset"
+                  type="tel"
+                  placeholder="+7 (___) ___-__-__*"
+                  required
+                />
+                <div class="cta-banner__bottom">
+                  <label class="cta-banner__agree">
+                    <input type="checkbox" required />
+                    <span
+                      >Отправляя форму, вы даёте согласие на обработку
+                      <a href="#">персональных данных</a></span
+                    >
+                  </label>
+                  <button class="cta-banner__submit btn-reset" type="submit">
+                    Заказать
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Нормативные документы -->
+      <section class="docs section">
+        <div class="container">
+          <div class="docs__head">
+            <h2 class="title__section">Нормативные <span>документы</span></h2>
+            <a href="#" class="btn-outline">Смотреть все</a>
+          </div>
+          <div class="docs__grid">
+            <div class="docs__item">
+              <div class="docs__card">
+                <div class="docs__image">
+                  <img src="img/docs/cert-1.jpg" alt="Сертификат" />
+                  <div class="docs__actions">
+                    <a href="#" class="docs__download btn-reset" download
+                      ><img src="img/icons/download.svg" alt=""
+                    /></a>
+                    <a href="#" class="docs__view btn-reset"
+                      ><img src="img/icons/file.svg" alt=""
+                    /></a>
+                  </div>
+                </div>
+                <span class="docs__name">Сертификат название</span>
+              </div>
+            </div>
+            <div class="docs__item">
+              <div class="docs__card">
+                <div class="docs__image">
+                  <img src="img/docs/cert-1.jpg" alt="Сертификат" />
+                  <div class="docs__actions">
+                    <a href="#" class="docs__download btn-reset" download
+                      ><img src="img/icons/download.svg" alt=""
+                    /></a>
+                    <a href="#" class="docs__view btn-reset"
+                      ><img src="img/icons/file.svg" alt=""
+                    /></a>
+                  </div>
+                </div>
+                <span class="docs__name">Сертификат название</span>
+              </div>
+            </div>
+            <div class="docs__item">
+              <div class="docs__card">
+                <div class="docs__image">
+                  <img src="img/docs/cert-1.jpg" alt="Сертификат" />
+                  <div class="docs__actions">
+                    <a href="#" class="docs__download btn-reset" download
+                      ><img src="img/icons/download.svg" alt=""
+                    /></a>
+                    <a href="#" class="docs__view btn-reset"
+                      ><img src="img/icons/file.svg" alt=""
+                    /></a>
+                  </div>
+                </div>
+                <span class="docs__name">Сертификат название</span>
+              </div>
+            </div>
+            <div class="docs__item">
+              <div class="docs__card">
+                <div class="docs__image">
+                  <img src="img/docs/cert-1.jpg" alt="Сертификат" />
+                  <div class="docs__actions">
+                    <a href="#" class="docs__download btn-reset" download
+                      ><img src="img/icons/download.svg" alt=""
+                    /></a>
+                    <a href="#" class="docs__view btn-reset"
+                      ><img src="img/icons/file.svg" alt=""
+                    /></a>
+                  </div>
+                </div>
+                <span class="docs__name">Сертификат название</span>
+              </div>
+            </div>
+            <div class="docs__item">
+              <div class="docs__card">
+                <div class="docs__image">
+                  <img src="img/docs/cert-1.jpg" alt="Сертификат" />
+                  <div class="docs__actions">
+                    <a href="#" class="docs__download btn-reset" download
+                      ><img src="img/icons/download.svg" alt=""
+                    /></a>
+                    <a href="#" class="docs__view btn-reset"
+                      ><img src="img/icons/file.svg" alt=""
+                    /></a>
+                  </div>
+                </div>
+                <span class="docs__name">Сертификат название</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="clients section">
+        <div class="container">
+          <h2 class="title__section clinets__title">
+            Наши <span>клиенты</span>
+          </h2>
+          <div class="clients__logos">
+            <div class="item">
+              <img src="./img/clients/1.webp" alt="" />
+            </div>
+            <div class="item">
+              <img src="./img/clients/2.webp" alt="" />
+            </div>
+            <div class="item">
+              <img src="./img/clients/3.webp" alt="" />
+            </div>
+            <div class="item">
+              <img src="./img/clients/4.webp" alt="" />
+            </div>
+            <div class="item">
+              <img src="./img/clients/5.webp" alt="" />
+            </div>
+            <div class="item">
+              <img src="./img/clients/6.webp" alt="" />
+            </div>
+            <div class="item">
+              <img src="./img/clients/7.webp" alt="" />
+            </div>
+            <div class="item">
+              <img src="./img/clients/8.webp" alt="" />
+            </div>
+            <div class="item">
+              <img src="./img/clients/9.webp" alt="" />
+            </div>
+            <div class="item">
+              <img src="./img/clients/10.webp" alt="" />
+            </div>
+            <div class="item">
+              <img src="./img/clients/11.webp" alt="" />
+            </div>
+            <div class="item">
+              <img src="./img/clients/12.webp" alt="" />
+            </div>
+            <div class="item">
+              <img src="./img/clients/13.webp" alt="" />
+            </div>
+            <div class="item">
+              <img src="./img/clients/14.webp" alt="" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Отзывы -->
+      <section class="reviews section">
+        <div class="container">
+          <div class="reviews__head">
+            <h2 class="title__section">
+              Отзывы и <span>благодарственные письма</span>
+            </h2>
+            <a href="#" class="btn-outline">Смотреть все</a>
+          </div>
+          <div class="reviews__grid">
+            <div class="reviews__text-list">
+              <div class="reviews__text-item">
+                <h3 class="reviews__author">Иван Петров</h3>
+                <span class="reviews__pos">Главный инженер, ООО «Объект»</span>
+                <p class="reviews__text">
+                  «Выполнили монтаж люков дымоудаления в срок, прошли испытания
+                  МЧС с первого раза. Отдельно отмечу качество документации для
+                  проектного отдела.»
+                </p>
+              </div>
+              <div class="reviews__text-item">
+                <h3 class="reviews__author">Иван Петров</h3>
+                <span class="reviews__pos">Главный инженер, ООО «Объект»</span>
+                <p class="reviews__text">
+                  «Выполнили монтаж люков дымоудаления в срок, прошли испытания
+                  МЧС с первого раза. Отдельно отмечу качество документации для
+                  проектного отдела.»
+                </p>
+              </div>
+              <div class="reviews__text-item">
+                <h3 class="reviews__author">Иван Петров</h3>
+                <span class="reviews__pos">Главный инженер, ООО «Объект»</span>
+                <p class="reviews__text">
+                  «Выполнили монтаж люков дымоудаления в срок, прошли испытания
+                  МЧС с первого раза. Отдельно отмечу качество документации для
+                  проектного отдела.»
+                </p>
+              </div>
+            </div>
+            <div class="reviews__letters">
+              <div class="reviews__letter">
+                <div class="reviews__letter-img">
+                  <img
+                    src="img/reviews/letter-1.jpg"
+                    alt="Благодарственное письмо"
+                  />
+                  <span class="reviews__letter-name">ООО «Спецпоставка»</span>
+                </div>
+              </div>
+              <div class="reviews__letter">
+                <div class="reviews__letter-img">
+                  <img
+                    src="img/reviews/letter-2.jpg"
+                    alt="Благодарственное письмо"
+                  />
+                  <span class="reviews__letter-name">ООО «Спецпоставка»</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Карьера -->
+      <section class="career section">
+        <div class="container">
+          <div class="career__inner">
+            <div class="career__head">
+              <h2 class="career__title">Карьера в EKOfix</h2>
+              <p class="career__subtitle">Открытые позиции и стажировки</p>
+            </div>
+            <div class="career__list">
+              <div class="career__item">
+                <div class="career__info">
+                  <h3 class="career__name">Инженер-проектировщик</h3>
+                  <div class="career__tags">
+                    <span class="career__tag">от 150 000 ₽</span>
+                    <span class="career__tag">Москва</span>
+                    <span class="career__tag">Полный день</span>
+                  </div>
+                </div>
+                <div class="career__actions">
+                  <button class="career__btn career__btn--outline btn-reset">
+                    Отправить резюме
+                  </button>
+                  <a href="#" class="career__btn career__btn--primary btn-reset"
+                    >Подробнее о вакансии</a
+                  >
+                </div>
+              </div>
+              <div class="career__item">
+                <div class="career__info">
+                  <h3 class="career__name">Монтажник высотник</h3>
+                  <div class="career__tags">
+                    <span class="career__tag">от 150 000 ₽</span>
+                    <span class="career__tag">Москва</span>
+                    <span class="career__tag">Полный день</span>
+                  </div>
+                </div>
+                <div class="career__actions">
+                  <button class="career__btn career__btn--outline btn-reset">
+                    Отправить резюме
+                  </button>
+                  <a href="#" class="career__btn career__btn--primary btn-reset"
+                    >Подробнее о вакансии</a
+                  >
+                </div>
+              </div>
+              <div class="career__item">
+                <div class="career__info">
+                  <h3 class="career__name">Технолог сварки</h3>
+                  <div class="career__tags">
+                    <span class="career__tag">от 150 000 ₽</span>
+                    <span class="career__tag">Москва</span>
+                    <span class="career__tag">Полный день</span>
+                  </div>
+                </div>
+                <div class="career__actions">
+                  <button class="career__btn career__btn--outline btn-reset">
+                    Отправить резюме
+                  </button>
+                  <a href="#" class="career__btn career__btn--primary btn-reset"
+                    >Подробнее о вакансии</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Блог -->
+      <section class="blog section">
+        <div class="container">
+          <div class="blog__head">
+            <h2 class="title__section">
+              Блог и <span>экспертные материалы</span>
+            </h2>
+            <div class="blog__nav">
+              <button class="blog__nav-btn blog__nav-btn--prev btn-reset">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path
+                    d="M10 12l-4-4 4-4"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <button class="blog__nav-btn blog__nav-btn--next btn-reset">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path
+                    d="M6 4l4 4-4 4"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="blog__slider swiper">
+            <div class="swiper-wrapper">
+              <!-- Слайд 1 -->
+              <div class="swiper-slide">
+                <article class="blog__card">
+                  <div class="blog__image">
+                    <span class="blog__tag">Торговый центр</span>
+                    <img src="img/blog/blog-1.jpg" alt="Статья 1" />
+                  </div>
+                  <div class="blog__content">
+                    <div class="blog__meta">
+                      <span class="blog__category">#Нормы и СП</span>
+                      <span class="blog__time">12 мин</span>
+                    </div>
+                    <h3 class="blog__name">
+                      <a href="#"
+                        >Как рассчитать площадь дымового окна по СП 7.13130</a
+                      >
+                    </h3>
+                    <p class="blog__text">
+                      «Выполнили монтаж люков дымоудаления в срок, прошли
+                      испытания МЧС с первого раза. Отдельно отмечу качество
+                      документации для проектного отдела.»
+                    </p>
+                  </div>
+                </article>
+              </div>
+              <!-- Слайд 2 -->
+              <div class="swiper-slide">
+                <article class="blog__card">
+                  <div class="blog__image">
+                    <span class="blog__tag">Торговый центр</span>
+                    <img src="img/blog/blog-1.jpg" alt="Статья 2" />
+                  </div>
+                  <div class="blog__content">
+                    <div class="blog__meta">
+                      <span class="blog__category">#Нормы и СП</span>
+                      <span class="blog__time">12 мин</span>
+                    </div>
+                    <h3 class="blog__name blog__name--green">
+                      <a href="#"
+                        >Как рассчитать площадь дымового окна по СП 7.13130</a
+                      >
+                    </h3>
+                    <p class="blog__text">
+                      «Выполнили монтаж люков дымоудаления в срок, прошли
+                      испытания МЧС с первого раза. Отдельно отмечу качество
+                      документации для проектного отдела.»
+                    </p>
+                  </div>
+                </article>
+              </div>
+              <!-- Слайд 3 -->
+              <div class="swiper-slide">
+                <article class="blog__card">
+                  <div class="blog__image">
+                    <span class="blog__tag">Торговый центр</span>
+                    <img src="img/blog/blog-1.jpg" alt="Статья 3" />
+                  </div>
+                  <div class="blog__content">
+                    <div class="blog__meta">
+                      <span class="blog__category">#Нормы и СП</span>
+                      <span class="blog__time">12 мин</span>
+                    </div>
+                    <h3 class="blog__name">
+                      <a href="#"
+                        >Как рассчитать площадь дымового окна по СП 7.13130</a
+                      >
+                    </h3>
+                    <p class="blog__text">
+                      «Выполнили монтаж люков дымоудаления в срок, прошли
+                      испытания МЧС с первого раза. Отдельно отмечу качество
+                      документации для проектного отдела.»
+                    </p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+          <a href="/blog.html" class="blog__all btn-outline">Все новости</a>
+        </div>
+      </section>
+
+      <!-- CTA по проекту -->
+      <section class="cta-project section">
+        <div class="container">
+          <div class="cta-banner__inner">
+            <div class="cta-banner__content">
+              <h2 class="cta-banner__title">Нужна консультация по проекту?</h2>
+              <p class="cta-banner__text">
+                Свяжемся в течение 30 минут в рабочее время и поможем с подбором
+                решения
+              </p>
+              <form class="cta-banner__form" action="#">
+                <input
+                  class="cta-banner__input input-reset"
+                  type="text"
+                  placeholder="Имя*"
+                  required
+                />
+                <input
+                  class="cta-banner__input input-reset"
+                  type="tel"
+                  placeholder="+7 (___) ___-__-__*"
+                  required
+                />
+                <div class="cta-banner__bottom">
+                  <label class="cta-banner__agree">
+                    <input type="checkbox" required />
+                    <span
+                      >Отправляя форму, вы даёте согласие на обработку
+                      <a href="#">персональных данных</a></span
+                    >
+                  </label>
+                  <button
+                    class="cta-banner__submit cta-banner__submit--white btn-reset"
+                    type="submit"
+                  >
+                    Перезвонить
+                  </button>
+                </div>
+              </form>
+            </div>
+            <div class="cta-banner__image">
+              <img
+                src="img/cta-project-bg.jpg"
+                alt="Консультация"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__col footer__col--logo">
+      <a href="/" class="footer__logo">
+        <img
+          src="img/logo.svg"
+          alt="EKOfix"
+          class="footer__logo-icon"
+          width="160"
+          height="40"
+        />
+      </a>
+      <div class="footer__contacts">
+        <a href="tel:+74950000000" class="footer__phone">+7 495 000-00-00</a>
+        <a href="mailto:info@ekofix.ru" class="footer__email">info@ekofix.ru</a>
+        <button class="footer__callback btn-reset" type="button">
+          Заказать звонок
+        </button>
+      </div>
+    </div>
+
+    <nav class="footer__col">
+      <span class="footer__col-title">Каталог</span>
+      <ul class="footer__nav list-reset">
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer__col">
+      <span class="footer__col-title">Услуги</span>
+      <ul class="footer__nav list-reset">
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer__col">
+      <span class="footer__col-title">О компании</span>
+      <ul class="footer__nav list-reset">
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer__col">
+      <span class="footer__col-title">Контакты</span>
+      <ul class="footer__nav list-reset">
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <span class="footer__copy">© 2026 Ekofix Engineering</span>
+      <a href="#" class="footer__policy">Политика конфиденциальности</a>
+    </div>
+  </div>
+</footer>
+ <div class="modal" id="consultation">
+  <div class="modal__overlay">
+    <div class="modal__container">
+      <button
+        class="btn-reset modal__close"
+        aria-label="Закрыть модальное окно"
+      ></button>
+      <div class="modal__content">
+        <h2 class="modal__title">Нужна консультация?</h2>
+        <p class="modal__text">
+          Свяжемся в течение 30 минут в рабочее время и поможем с подбором
+          решения
+        </p>
+        <form class="modal__form" action="#">
+          <input
+            class="modal__input input-reset"
+            type="text"
+            placeholder="Имя*"
+            required
+          />
+          <input
+            class="modal__input input-reset"
+            type="tel"
+            placeholder="+7 (___) ___-__-__*"
+            required
+          />
+          <div class="modal__bottom">
+            <label class="modal__agree">
+              <input type="checkbox" required />
+              <span
+                >Отправляя форму, вы даёте согласие на обработку
+                <a href="#">персональных данных</a></span
+              >
+            </label>
+            <button class="modal__submit btn-reset" type="submit">
+              Получить консультацию
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+  </body>
+</html>

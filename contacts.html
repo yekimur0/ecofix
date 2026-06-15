@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="ru" class="page">
+  <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <meta name="theme-color" content="#111111" />
+  <title>title</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/vendor.css" />
+  <link rel="stylesheet" href="css/main.css" />
+  <script defer src="js/main.js"></script>
+</head>
+
+  <body class="page__body">
+    <header class="header">
+  <div class="container header__inner">
+    <a href="/" class="header__logo">
+      <img
+        src="img/logo.svg"
+        alt="EKOfix"
+        class="header__logo-icon"
+        width="160"
+        height="40"
+      />
+    </a>
+
+    <nav class="header__nav">
+      <ul class="header__nav-list list-reset">
+        <li><a href="/catalog.html" class="header__nav-link">Каталог</a></li>
+        <li><a href="/services.html" class="header__nav-link">Услуги</a></li>
+        <li><a href="/projects.html" class="header__nav-link">Проекты</a></li>
+        <li><a href="/about.html" class="header__nav-link">О компании</a></li>
+        <li><a href="/blog.html" class="header__nav-link">Блог</a></li>
+        <li><a href="/contacts.html" class="header__nav-link">Контакты</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__contacts">
+      <div class="header__phone-wrap">
+        <a href="tel:+74850000000" class="header__phone"
+          ><!-- typograf ignore:start -->+7 (485-00) 0-00-00<!-- typograf ignore:end --></a
+        >
+        <span class="header__worktime">пн-пт: 9:00–18:00</span>
+      </div>
+      <button
+        class="header__callback btn-reset"
+        type="button"
+        data-modal-path="consultation"
+      >
+        Заказать звонок
+      </button>
+    </div>
+
+    <button class="burger btn-reset" type="button" aria-label="Открыть меню">
+      <span class="burger__line"></span>
+    </button>
+  </div>
+</header>
+
+    <main class="main">
+      <!-- Hero Контакты -->
+      <section class="catalog-hero">
+        <div class="container">
+          <nav class="breadcrumbs">
+            <ul class="breadcrumbs__list list-reset">
+              <li class="breadcrumbs__item"><a href="/">Главная</a></li>
+              <li class="breadcrumbs__item">Контакты</li>
+            </ul>
+          </nav>
+          <h1 class="catalog-hero__title">
+            20 лет на рынке систем дымоудаления и зенитных фонарей
+          </h1>
+          <div class="catalog-hero__stats">
+            <span class="catalog-hero__stat">От проектирования до монтажа</span>
+            <span class="catalog-hero__stat">1500+ объектов</span>
+            <span class="catalog-hero__stat">МЧС-сертификация</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Свяжитесь удобным способом -->
+      <section class="contacts-page section">
+        <div class="container">
+          <h2 class="title__section">
+            Свяжитесь <span>удобным способом</span>
+          </h2>
+
+          <div class="contacts-info">
+            <div class="contacts-info__top">
+              <div class="contacts-info__item">
+                <span class="contacts-info__label">БЦ «Белорусский»</span>
+                <address class="contacts-info__value">
+                  Москва, ул. Лесная, 10
+                </address>
+              </div>
+              <div class="contacts-info__item">
+                <span class="contacts-info__label">Ответим в течение часа</span>
+                <a href="mailto:info@ekofix.ru" class="contacts-info__value"
+                  >info@ekofix.ru</a
+                >
+              </div>
+              <div class="contacts-info__item">
+                <span class="contacts-info__label">пн-пт 9:00–18:00</span>
+                <a href="tel:+74950000000" class="contacts-info__value"
+                  >+7 495 000-00-00</a
+                >
+              </div>
+              <div class="contacts-info__socials">
+                <a href="#" class="social-link social-link--vk"
+                  ><img src="img/icons/vk.svg" alt="VK"
+                /></a>
+                <a href="#" class="social-link social-link--tg"
+                  ><img src="img/icons/tg.svg" alt="Telegram"
+                /></a>
+                <a href="#" class="social-link social-link--wa"
+                  ><img src="img/icons/wa.svg" alt="WhatsApp"
+                /></a>
+                <a href="#" class="social-link social-link--yt"
+                  ><img src="img/icons/yt.svg" alt="YouTube"
+                /></a>
+              </div>
+            </div>
+            <div class="contacts-info__bottom">
+              <span class="contacts-info__how">Как добраться</span>
+              <div class="contacts-info__routes">
+                <span class="route-tag route-tag--metro"
+                  >М. Белорусская (5 мин)</span
+                >
+                <span class="route-tag route-tag--bus"
+                  >Автобус м27 (ост. Лесная)</span
+                >
+                <span class="route-tag route-tag--walk"
+                  >Пешком от М. Менделеевская (10 мин)</span
+                >
+                <span class="route-tag route-tag--parking"
+                  >Платная парковка у БЦ</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="contacts-map">
+            <div class="contacts-map__wrap">
+              <!-- Здесь будет карта -->
+              <img
+                src="img/map-placeholder.jpg"
+                alt="Карта"
+                class="contacts-map__img"
+              />
+            </div>
+            <div class="contacts-map__photo">
+              <img src="img/office-photo.jpg" alt="Наш офис" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Реквизиты -->
+      <section class="requisites section">
+        <div class="container">
+          <h2 class="title__section">Реквизиты <span>компании</span></h2>
+          <div class="tech-specs__table">
+            <div class="tech-specs__row">
+              <div class="tech-specs__label">Юридический адрес:</div>
+              <div class="tech-specs__value">
+                119019, г. Москва, пер. Афанасьевский Б.д.27, стр. 4, оф. 30
+              </div>
+            </div>
+            <div class="tech-specs__row">
+              <div class="tech-specs__label">Фактический адрес:</div>
+              <div class="tech-specs__value">
+                121378, г. Москва, ул. Горбунова 2, БЦ Гранд Сетунь Плаза, оф.
+                В304
+              </div>
+            </div>
+            <div class="tech-specs__row">
+              <div class="tech-specs__label">Почтовый адрес:</div>
+              <div class="tech-specs__value">
+                119019, г. Москва, пер. Афанасьевский Б.д.27, стр. 4, офис 30
+              </div>
+            </div>
+            <div class="tech-specs__row">
+              <div class="tech-specs__label">ИНН</div>
+              <div class="tech-specs__value">00000000</div>
+            </div>
+            <div class="tech-specs__row">
+              <div class="tech-specs__label">КПП</div>
+              <div class="tech-specs__value">00000000</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA баннер (Нестандартный размер) -->
+      <section class="cta-banner section">
+        <div class="container">
+          <div class="cta-banner__inner">
+            <div class="cta-banner__image">
+              <img src="img/cta-bg.jpg" alt="Продукция" loading="lazy" />
+            </div>
+            <div class="cta-banner__content">
+              <h2 class="cta-banner__title">
+                Нужен нестандартный размер или задача?
+              </h2>
+              <p class="cta-banner__text">
+                Изготавливаем под заказ по вашим чертежам
+              </p>
+              <form class="cta-banner__form" action="#">
+                <input
+                  class="cta-banner__input input-reset"
+                  type="text"
+                  placeholder="Имя*"
+                  required
+                />
+                <input
+                  class="cta-banner__input input-reset"
+                  type="tel"
+                  placeholder="+7 (___) ___-__-__*"
+                  required
+                />
+                <div class="cta-banner__file">
+                  <label class="cta-banner__file-label">
+                    <input type="file" class="visually-hidden" />
+                    <span class="cta-banner__file-btn">
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 16 16"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M13.5 8V11.5C13.5 12.6046 12.6046 13.5 11.5 13.5H4.5C3.39543 13.5 2.5 12.6046 2.5 11.5V8M11 5L8 2M8 2L5 5M8 2V10"
+                          stroke="currentColor"
+                          stroke-width="1.5"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                      </svg>
+                      Прикрепите файл с ТЗ
+                    </span>
+                  </label>
+                </div>
+                <div class="cta-banner__bottom">
+                  <label class="cta-banner__agree">
+                    <input type="checkbox" required />
+                    <span
+                      >Отправляя форму, вы даёте согласие на обработку
+                      <a href="#">персональных данных</a></span
+                    >
+                  </label>
+                  <button class="cta-banner__submit btn-reset" type="submit">
+                    Заказать
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Блог -->
+      <section class="blog section">
+        <div class="container">
+          <div class="blog__head">
+            <h2 class="title__section">
+              Блог и <span>экспертные материалы</span>
+            </h2>
+            <div class="blog__nav">
+              <button class="blog__nav-btn blog__nav-btn--prev btn-reset">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path
+                    d="M10 12l-4-4 4-4"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <button class="blog__nav-btn blog__nav-btn--next btn-reset">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <path
+                    d="M6 4l4 4-4 4"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="blog__slider swiper">
+            <div class="swiper-wrapper">
+              <!-- Слайд 1 -->
+              <div class="swiper-slide">
+                <article class="blog__card">
+                  <div class="blog__image">
+                    <span class="blog__tag">Торговый центр</span>
+                    <img src="img/blog/blog-1.jpg" alt="Статья 1" />
+                  </div>
+                  <div class="blog__content">
+                    <div class="blog__meta">
+                      <span class="blog__category">#Нормы и СП</span>
+                      <span class="blog__time">12 мин</span>
+                    </div>
+                    <h3 class="blog__name">
+                      <a href="#"
+                        >Как рассчитать площадь дымового окна по СП 7.13130</a
+                      >
+                    </h3>
+                    <p class="blog__text">
+                      «Выполнили монтаж люков дымоудаления в срок, прошли
+                      испытания МЧС с первого раза. Отдельно отмечу качество
+                      документации для проектного отдела.»
+                    </p>
+                  </div>
+                </article>
+              </div>
+              <!-- Слайд 2 -->
+              <div class="swiper-slide">
+                <article class="blog__card">
+                  <div class="blog__image">
+                    <span class="blog__tag">Торговый центр</span>
+                    <img src="img/blog/blog-1.jpg" alt="Статья 2" />
+                  </div>
+                  <div class="blog__content">
+                    <div class="blog__meta">
+                      <span class="blog__category">#Нормы и СП</span>
+                      <span class="blog__time">12 мин</span>
+                    </div>
+                    <h3 class="blog__name blog__name--green">
+                      <a href="#"
+                        >Как рассчитать площадь дымового окна по СП 7.13130</a
+                      >
+                    </h3>
+                    <p class="blog__text">
+                      «Выполнили монтаж люков дымоудаления в срок, прошли
+                      испытания МЧС с первого раза. Отдельно отмечу качество
+                      документации для проектного отдела.»
+                    </p>
+                  </div>
+                </article>
+              </div>
+              <!-- Слайд 3 -->
+              <div class="swiper-slide">
+                <article class="blog__card">
+                  <div class="blog__image">
+                    <span class="blog__tag">Торговый центр</span>
+                    <img src="img/blog/blog-1.jpg" alt="Статья 3" />
+                  </div>
+                  <div class="blog__content">
+                    <div class="blog__meta">
+                      <span class="blog__category">#Нормы и СП</span>
+                      <span class="blog__time">12 мин</span>
+                    </div>
+                    <h3 class="blog__name">
+                      <a href="#"
+                        >Как рассчитать площадь дымового окна по СП 7.13130</a
+                      >
+                    </h3>
+                    <p class="blog__text">
+                      «Выполнили монтаж люков дымоудаления в срок, прошли
+                      испытания МЧС с первого раза. Отдельно отмечу качество
+                      документации для проектного отдела.»
+                    </p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+          <a href="/blog.html" class="blog__all btn-outline">Все новости</a>
+        </div>
+      </section>
+
+      <!-- CTA по проекту -->
+      <section class="cta-project section">
+        <div class="container">
+          <div class="cta-banner__inner">
+            <div class="cta-banner__content">
+              <h2 class="cta-banner__title">Нужна консультация по проекту?</h2>
+              <p class="cta-banner__text">
+                Свяжемся в течение 30 минут в рабочее время и поможем с подбором
+                решения
+              </p>
+              <form class="cta-banner__form" action="#">
+                <input
+                  class="cta-banner__input input-reset"
+                  type="text"
+                  placeholder="Имя*"
+                  required
+                />
+                <input
+                  class="cta-banner__input input-reset"
+                  type="tel"
+                  placeholder="+7 (___) ___-__-__*"
+                  required
+                />
+                <div class="cta-banner__bottom">
+                  <label class="cta-banner__agree">
+                    <input type="checkbox" required />
+                    <span
+                      >Отправляя форму, вы даёте согласие на обработку
+                      <a href="#">персональных данных</a></span
+                    >
+                  </label>
+                  <button
+                    class="cta-banner__submit cta-banner__submit--white btn-reset"
+                    type="submit"
+                  >
+                    Перезвонить
+                  </button>
+                </div>
+              </form>
+            </div>
+            <div class="cta-banner__image">
+              <img
+                src="img/cta-project-bg.jpg"
+                alt="Консультация"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__col footer__col--logo">
+      <a href="/" class="footer__logo">
+        <img
+          src="img/logo.svg"
+          alt="EKOfix"
+          class="footer__logo-icon"
+          width="160"
+          height="40"
+        />
+      </a>
+      <div class="footer__contacts">
+        <a href="tel:+74950000000" class="footer__phone">+7 495 000-00-00</a>
+        <a href="mailto:info@ekofix.ru" class="footer__email">info@ekofix.ru</a>
+        <button class="footer__callback btn-reset" type="button">
+          Заказать звонок
+        </button>
+      </div>
+    </div>
+
+    <nav class="footer__col">
+      <span class="footer__col-title">Каталог</span>
+      <ul class="footer__nav list-reset">
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer__col">
+      <span class="footer__col-title">Услуги</span>
+      <ul class="footer__nav list-reset">
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer__col">
+      <span class="footer__col-title">О компании</span>
+      <ul class="footer__nav list-reset">
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer__col">
+      <span class="footer__col-title">Контакты</span>
+      <ul class="footer__nav list-reset">
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <span class="footer__copy">© 2026 Ekofix Engineering</span>
+      <a href="#" class="footer__policy">Политика конфиденциальности</a>
+    </div>
+  </div>
+</footer>
+ <div class="modal" id="consultation">
+  <div class="modal__overlay">
+    <div class="modal__container">
+      <button
+        class="btn-reset modal__close"
+        aria-label="Закрыть модальное окно"
+      ></button>
+      <div class="modal__content">
+        <h2 class="modal__title">Нужна консультация?</h2>
+        <p class="modal__text">
+          Свяжемся в течение 30 минут в рабочее время и поможем с подбором
+          решения
+        </p>
+        <form class="modal__form" action="#">
+          <input
+            class="modal__input input-reset"
+            type="text"
+            placeholder="Имя*"
+            required
+          />
+          <input
+            class="modal__input input-reset"
+            type="tel"
+            placeholder="+7 (___) ___-__-__*"
+            required
+          />
+          <div class="modal__bottom">
+            <label class="modal__agree">
+              <input type="checkbox" required />
+              <span
+                >Отправляя форму, вы даёте согласие на обработку
+                <a href="#">персональных данных</a></span
+              >
+            </label>
+            <button class="modal__submit btn-reset" type="submit">
+              Получить консультацию
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+  </body>
+</html>

@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="ru" class="page">
+  <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <meta name="theme-color" content="#111111" />
+  <title>title</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/vendor.css" />
+  <link rel="stylesheet" href="css/main.css" />
+  <script defer src="js/main.js"></script>
+</head>
+
+  <body class="page__body">
+    <header class="header">
+  <div class="container header__inner">
+    <a href="/" class="header__logo">
+      <img
+        src="img/logo.svg"
+        alt="EKOfix"
+        class="header__logo-icon"
+        width="160"
+        height="40"
+      />
+    </a>
+
+    <nav class="header__nav">
+      <ul class="header__nav-list list-reset">
+        <li><a href="/catalog.html" class="header__nav-link">Каталог</a></li>
+        <li><a href="/services.html" class="header__nav-link">Услуги</a></li>
+        <li><a href="/projects.html" class="header__nav-link">Проекты</a></li>
+        <li><a href="/about.html" class="header__nav-link">О компании</a></li>
+        <li><a href="/blog.html" class="header__nav-link">Блог</a></li>
+        <li><a href="/contacts.html" class="header__nav-link">Контакты</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__contacts">
+      <div class="header__phone-wrap">
+        <a href="tel:+74850000000" class="header__phone"
+          ><!-- typograf ignore:start -->+7 (485-00) 0-00-00<!-- typograf ignore:end --></a
+        >
+        <span class="header__worktime">пн-пт: 9:00–18:00</span>
+      </div>
+      <button
+        class="header__callback btn-reset"
+        type="button"
+        data-modal-path="consultation"
+      >
+        Заказать звонок
+      </button>
+    </div>
+
+    <button class="burger btn-reset" type="button" aria-label="Открыть меню">
+      <span class="burger__line"></span>
+    </button>
+  </div>
+</header>
+
+    <main class="main">
+      <section class="product section">
+        <div class="container">
+          <nav class="breadcrumbs">
+            <ul class="breadcrumbs__list list-reset">
+              <li class="breadcrumbs__item"><a href="/">Главная</a></li>
+              <li class="breadcrumbs__item">
+                <a href="/catalog.html">Каталог</a>
+              </li>
+              <li class="breadcrumbs__item">
+                <a href="#">Люки дымоудаления</a>
+              </li>
+              <li class="breadcrumbs__item">ЛДЗ-1000</li>
+            </ul>
+          </nav>
+
+          <div class="product__main">
+            <div class="product__gallery">
+              <div class="product__thumbs">
+                <div class="product__thumb is-active">
+                  <img src="img/catalog/product-1.png" alt="" />
+                </div>
+                <div class="product__thumb">
+                  <img src="img/catalog/product-1.png" alt="" />
+                </div>
+                <div class="product__thumb">
+                  <img src="img/catalog/product-1.png" alt="" />
+                </div>
+                <div class="product__thumb">
+                  <img src="img/catalog/product-1.png" alt="" />
+                </div>
+              </div>
+              <div class="product__big-img">
+                <img
+                  src="img/catalog/product-1.png"
+                  alt="Люк дымоудаления ЛДЗ-1000х1500"
+                />
+              </div>
+            </div>
+
+            <div class="product__info">
+              <div class="product__meta">
+                <span class="product__tag">Модель #1</span>
+                <span class="product__sku">Артикул: LDZ-1000-1500</span>
+              </div>
+              <h1 class="product__title">Люк дымоудаления ЛДЗ-1000×1500</h1>
+
+              <div class="product__specs-short">
+                <div class="product__spec-row">
+                  <span>Материал корпуса</span>
+                  <div class="dots"></div>
+                  <strong>Сталь / нержавейка</strong>
+                </div>
+                <div class="product__spec-row">
+                  <span>Размер</span>
+                  <div class="dots"></div>
+                  <strong>800×1200 / 1000×1500 / 1500×2000 / Свой</strong>
+                </div>
+                <div class="product__spec-row">
+                  <span>Привод</span>
+                  <div class="dots"></div>
+                  <strong>Электро / Пневмо / Трос</strong>
+                </div>
+                <div class="product__spec-row">
+                  <span>Материал</span>
+                  <div class="dots"></div>
+                  <strong>Сталь / Нержавейка</strong>
+                </div>
+                <div class="product__spec-row">
+                  <span>Цвет RAL</span>
+                  <div class="dots"></div>
+                  <strong>7024 / 9016 / Свой</strong>
+                </div>
+                <a href="#tech" class="product__all-specs"
+                  >Все характеристики</a
+                >
+              </div>
+
+              <div class="product__price-block">
+                <span class="product__price">от 45 000 ₽/шт</span>
+                <span class="product__old-price">от 45 000 ₽/шт</span>
+              </div>
+
+              <div class="product__actions">
+                <button
+                  class="product__btn product__btn--primary btn-reset"
+                  data-modal-path="consultation"
+                >
+                  Рассчитать стоимость
+                </button>
+                <a href="#" class="product__btn product__btn--outline btn-reset"
+                  >Скачать тех.лист</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="tech" class="tech-specs section">
+        <div class="container">
+          <h2 class="title__section">
+            Технические <span>характеристики</span>
+          </h2>
+          <div class="tech-specs__table">
+            <div class="tech-specs__row">
+              <div class="tech-specs__label">Материал корпуса</div>
+              <div class="tech-specs__value">Сталь / нержавейка</div>
+            </div>
+            <div class="tech-specs__row">
+              <div class="tech-specs__label">Площадь дымового окна</div>
+              <div class="tech-specs__value">1.5 м²</div>
+            </div>
+            <div class="tech-specs__row">
+              <div class="tech-specs__label">Предел огнестойкости</div>
+              <div class="tech-specs__value">EI 60</div>
+            </div>
+            <div class="tech-specs__row">
+              <div class="tech-specs__label">Тип привода</div>
+              <div class="tech-specs__value">
+                электрический 24В / пневматический / тросовый
+              </div>
+            </div>
+            <div class="tech-specs__row">
+              <div class="tech-specs__label">Температурный диапазон</div>
+              <div class="tech-specs__value">-40…+80 °C</div>
+            </div>
+            <div class="tech-specs__row">
+              <div class="tech-specs__label">Уровень защиты IP</div>
+              <div class="tech-specs__value">IP54</div>
+            </div>
+            <div class="tech-specs__row">
+              <div class="tech-specs__label">Масса</div>
+              <div class="tech-specs__value">42 кг</div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="product-descr section">
+        <div class="container">
+          <h2 class="title__section">Описание <span>товара</span></h2>
+          <div class="product-descr__grid">
+            <div class="product-descr__col">
+              <p>
+                Есть над чем задуматься: тщательные исследования конкурентов
+                неоднозначны и будут смешаны с не уникальными данными до степени
+                совершенной неузнаваемости, из-за чего возрастает их статус
+                бесполезности. Но диаграммы связей формируют глобальную
+                экономическую сеть и при этом — представлены в исключительно
+                положительном свете. Повседневная практика показывает, что
+                глубокий уровень погружения является качественно новой ступенью
+                прогресса профессионального сообщества. Не следует, однако,
+                забывать, что постоянный количественный рост и сфера нашей
+                активности является качественно новой ступенью вывода текущих
+                активов. Высокий уровень вовлечения представителей целевой
+                аудитории является четким доказательством простого факта:
+                экономическая повестка сегодняшнего дня играет важную роль в
+                формировании глубокомысленных рассуждений. Однозначно, действия
+                представителей оппозиции и по сей день остаются уделом
+                либералов, которые жаждут быть описаны максимально подробно.
+              </p>
+              <p>
+                Противоположная точка зрения подразумевает, что независимые
+                государства и по сей день остаются уделом либералов, которые
+                жаждут быть призваны к ответу. Но экономическая повестка
+                сегодняшнего дня говорит о возможностях новых принципов
+                формирования материально-технической и кадровой базы.
+                Современные технологии достигли такого уровня, что курс на
+                социально-ориентированный национальный проект однозначно
+                фиксирует необходимость поэтапного и последовательного развития
+                общества. В целом, конечно, высококачественный прототип будущего
+                проекта играет важную роль в формировании стандартных подходов.
+                В своём стремлении повысить качество жизни, они забывают, что
+                синтетическое тестирование требует от нас анализа поставленных
+                обществом задач. Есть над чем задуматься: тщательные
+                исследования конкурентов преданы социально-демократической
+                анафеме.
+              </p>
+            </div>
+            <div class="product-descr__col">
+              <p>
+                Есть над чем задуматься: тщательные исследования конкурентов
+                неоднозначны и будут смешаны с не уникальными данными до степени
+                совершенной неузнаваемости, из-за чего возрастает их статус
+                бесполезности. Но диаграммы связей формируют глобальную
+                экономическую сеть и при этом — представлены в исключительно
+                положительном свете. Повседневная практика показывает, что
+                глубокий уровень погружения является качественно новой ступенью
+                прогресса профессионального сообщества. Не следует, однако,
+                забывать, что постоянный количественный рост и сфера нашей
+                активности является качественно новой ступенью вывода текущих
+                активов. Высокий уровень вовлечения представителей целевой
+                аудитории является четким доказательством простого факта:
+                экономическая повестка сегодняшнего дня играет важную роль в
+                формировании глубокомысленных рассуждений. Однозначно, действия
+                представителей оппозиции и по сей день остаются уделом
+                либералов, которые жаждут быть описаны максимально подробно.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="usage section">
+        <div class="container">
+          <h2 class="title__section">Область <span>применения</span></h2>
+          <div class="usage__grid">
+            <div class="usage__item">
+              <img src="img/usage/usage-1.jpg" alt="Торговые центры" />
+              <span class="usage__name">Торговые центры</span>
+            </div>
+            <div class="usage__item">
+              <img src="img/usage/usage-2.jpg" alt="Склады и логистика" />
+              <span class="usage__name">Склады и логистика</span>
+            </div>
+            <div class="usage__item">
+              <img src="img/usage/usage-3.jpg" alt="Производство" />
+              <span class="usage__name">Производство</span>
+            </div>
+            <div class="usage__item">
+              <img src="img/usage/usage-4.jpg" alt="Спортивные объекты" />
+              <span class="usage__name">Спортивные объекты</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="steps section">
+        <div class="container">
+          <h2 class="title__section">Монтаж <span>и сроки</span></h2>
+          <div class="steps__grid">
+            <div class="steps__item steps__item--green">
+              <h3 class="steps__name">Обмер</h3>
+              <span class="steps__time">1-2 дня</span>
+              <p class="steps__text">
+                Выезжаем на объект, выполняем точные замеры, оцениваем
+                особенности кровли и подготавливаем техническое решение под ваш
+                проект
+              </p>
+            </div>
+            <div class="steps__item">
+              <h3 class="steps__name">Производство</h3>
+              <span class="steps__time">3-4 недели</span>
+              <p class="steps__text">
+                Изготавливаем люки дымоудаления и зенитные фонари на собственном
+                производстве с учётом размеров, требований проекта и норм
+                безопасности
+              </p>
+            </div>
+            <div class="steps__item steps__item--image">
+              <img src="img/steps/steps-1.webp" alt="Производство" />
+            </div>
+            <div class="steps__item steps__item--image">
+              <img src="img/steps/steps-2.webp" alt="Монтаж" />
+            </div>
+            <div class="steps__item steps__item--green">
+              <h3 class="steps__name">Монтаж</h3>
+              <span class="steps__time">2-5 дней</span>
+              <p class="steps__text">
+                Профессионально выполняем установку конструкций, герметизацию и
+                подключение необходимых систем. Работаем аккуратно и соблюдаем
+                сроки
+              </p>
+            </div>
+            <div class="steps__item">
+              <h3 class="steps__name">Приёмка</h3>
+              <span class="steps__time">1 день</span>
+              <p class="steps__text">
+                Проводим финальную проверку, сдаём объект и предоставляем всю
+                необходимую документацию
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Документы для проекта -->
+      <section class="docs section">
+        <div class="container">
+          <div class="docs__head">
+            <h2 class="title__section">Документы <span>для проекта</span></h2>
+            <a href="#" class="btn-outline">Смотреть все</a>
+          </div>
+          <div class="docs__grid">
+            <div class="docs__item">
+              <div class="docs__card">
+                <div class="docs__image">
+                  <img src="img/docs/cert-1.jpg" alt="Сертификат" />
+                  <div class="docs__actions">
+                    <a href="#" class="docs__download btn-reset" download
+                      ><img src="img/icons/download.svg" alt=""
+                    /></a>
+                    <a href="#" class="docs__view btn-reset"
+                      ><img src="img/icons/file.svg" alt=""
+                    /></a>
+                  </div>
+                </div>
+                <span class="docs__name">Сертификат название</span>
+              </div>
+            </div>
+            <div class="docs__item">
+              <div class="docs__card">
+                <div class="docs__image">
+                  <img src="img/docs/cert-1.jpg" alt="Сертификат" />
+                  <div class="docs__actions">
+                    <a href="#" class="docs__download btn-reset" download
+                      ><img src="img/icons/download.svg" alt=""
+                    /></a>
+                    <a href="#" class="docs__view btn-reset"
+                      ><img src="img/icons/file.svg" alt=""
+                    /></a>
+                  </div>
+                </div>
+                <span class="docs__name">Сертификат название</span>
+              </div>
+            </div>
+            <div class="docs__item">
+              <div class="docs__card">
+                <div class="docs__image">
+                  <img src="img/docs/cert-1.jpg" alt="Сертификат" />
+                  <div class="docs__actions">
+                    <a href="#" class="docs__download btn-reset" download
+                      ><img src="img/icons/download.svg" alt=""
+                    /></a>
+                    <a href="#" class="docs__view btn-reset"
+                      ><img src="img/icons/file.svg" alt=""
+                    /></a>
+                  </div>
+                </div>
+                <span class="docs__name">Сертификат название</span>
+              </div>
+            </div>
+            <div class="docs__item">
+              <div class="docs__card">
+                <div class="docs__image">
+                  <img src="img/docs/cert-1.jpg" alt="Сертификат" />
+                  <div class="docs__actions">
+                    <a href="#" class="docs__download btn-reset" download
+                      ><img src="img/icons/download.svg" alt=""
+                    /></a>
+                    <a href="#" class="docs__view btn-reset"
+                      ><img src="img/icons/file.svg" alt=""
+                    /></a>
+                  </div>
+                </div>
+                <span class="docs__name">Сертификат название</span>
+              </div>
+            </div>
+            <div class="docs__item">
+              <div class="docs__card">
+                <div class="docs__image">
+                  <img src="img/docs/cert-1.jpg" alt="Сертификат" />
+                  <div class="docs__actions">
+                    <a href="#" class="docs__download btn-reset" download
+                      ><img src="img/icons/download.svg" alt=""
+                    /></a>
+                    <a href="#" class="docs__view btn-reset"
+                      ><img src="img/icons/file.svg" alt=""
+                    /></a>
+                  </div>
+                </div>
+                <span class="docs__name">Сертификат название</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Похожие товары -->
+      <section class="related section">
+        <div class="container">
+          <h2 class="title__section">Похожие <span>товары</span></h2>
+          <div class="catalog__grid">
+            <div class="catalog__item">
+              <article class="product-card">
+                <div class="product-card__image">
+                  <span class="product-card__model">Модель #1</span>
+                  <img
+                    src="img/catalog/product-1.png"
+                    alt="Люк ЛДЗ-1000х1500"
+                  />
+                </div>
+                <div class="product-card__content">
+                  <h3 class="product-card__title">Люк ЛДЗ-1000×1500</h3>
+                  <div class="product-card__footer">
+                    <span class="product-card__price">от 45 000 ₽</span>
+                    <a href="/product.html" class="product-card__btn btn-reset"
+                      >Подробнее →</a
+                    >
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="catalog__item">
+              <article class="product-card">
+                <div class="product-card__image">
+                  <span class="product-card__model">Модель #1</span>
+                  <img
+                    src="img/catalog/product-1.png"
+                    alt="Люк ЛДЗ-1000х1500"
+                  />
+                </div>
+                <div class="product-card__content">
+                  <h3 class="product-card__title">Люк ЛДЗ-1000×1500</h3>
+                  <div class="product-card__footer">
+                    <span class="product-card__price">от 45 000 ₽</span>
+                    <a href="/product.html" class="product-card__btn btn-reset"
+                      >Подробнее →</a
+                    >
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="catalog__item">
+              <article class="product-card">
+                <div class="product-card__image">
+                  <span class="product-card__model">Модель #1</span>
+                  <img
+                    src="img/catalog/product-1.png"
+                    alt="Люк ЛДЗ-1000х1500"
+                  />
+                </div>
+                <div class="product-card__content">
+                  <h3 class="product-card__title">Люк ЛДЗ-1000×1500</h3>
+                  <div class="product-card__footer">
+                    <span class="product-card__price">от 45 000 ₽</span>
+                    <a href="/product.html" class="product-card__btn btn-reset"
+                      >Подробнее →</a
+                    >
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="catalog__item">
+              <article class="product-card">
+                <div class="product-card__image">
+                  <span class="product-card__model">Модель #1</span>
+                  <img
+                    src="img/catalog/product-1.png"
+                    alt="Люк ЛДЗ-1000х1500"
+                  />
+                </div>
+                <div class="product-card__content">
+                  <h3 class="product-card__title">Люк ЛДЗ-1000×1500</h3>
+                  <div class="product-card__footer">
+                    <span class="product-card__price">от 45 000 ₽</span>
+                    <a href="/product.html" class="product-card__btn btn-reset"
+                      >Подробнее →</a
+                    >
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Отзывы -->
+      <section class="reviews section">
+        <div class="container">
+          <div class="reviews__head">
+            <h2 class="title__section">
+              Отзывы и <span>благодарственные письма</span>
+            </h2>
+            <a href="#" class="btn-outline">Смотреть все</a>
+          </div>
+          <div class="reviews__grid">
+            <div class="reviews__text-list">
+              <div class="reviews__text-item">
+                <h3 class="reviews__author">Иван Петров</h3>
+                <span class="reviews__pos">Главный инженер, ООО «Объект»</span>
+                <p class="reviews__text">
+                  «Выполнили монтаж люков дымоудаления в срок, прошли испытания
+                  МЧС с первого раза. Отдельно отмечу качество документации для
+                  проектного отдела.»
+                </p>
+              </div>
+              <div class="reviews__text-item">
+                <h3 class="reviews__author">Иван Петров</h3>
+                <span class="reviews__pos">Главный инженер, ООО «Объект»</span>
+                <p class="reviews__text">
+                  «Выполнили монтаж люков дымоудаления в срок, прошли испытания
+                  МЧС с первого раза. Отдельно отмечу качество документации для
+                  проектного отдела.»
+                </p>
+              </div>
+              <div class="reviews__text-item">
+                <h3 class="reviews__author">Иван Петров</h3>
+                <span class="reviews__pos">Главный инженер, ООО «Объект»</span>
+                <p class="reviews__text">
+                  «Выполнили монтаж люков дымоудаления в срок, прошли испытания
+                  МЧС с первого раза. Отдельно отмечу качество документации для
+                  проектного отдела.»
+                </p>
+              </div>
+            </div>
+            <div class="reviews__letters">
+              <div class="reviews__letter">
+                <div class="reviews__letter-img">
+                  <img
+                    src="img/reviews/letter-1.jpg"
+                    alt="Благодарственное письмо"
+                  />
+                  <span class="reviews__letter-name">ООО «Спецпоставка»</span>
+                </div>
+              </div>
+              <div class="reviews__letter">
+                <div class="reviews__letter-img">
+                  <img
+                    src="img/reviews/letter-2.jpg"
+                    alt="Благодарственное письмо"
+                  />
+                  <span class="reviews__letter-name">ООО «Спецпоставка»</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="faq section">
+        <div class="container">
+          <h2 class="title__section">Часто задаваемые <span>вопросы</span></h2>
+          <ul class="faq__list list-reset">
+            <li class="faq__item">
+              <button class="faq__question btn-reset" type="button">
+                Какие сертификаты у вашего оборудования?
+              </button>
+              <div class="faq__answer">
+                <p>
+                  Безусловно, глубокий уровень погружения является качественно
+                  новой ступенью своевременного выполнения сверхзадачи. Ясность
+                  нашей позиции очевидна: выбранный нами инновационный путь
+                  способствует повышению качества своевременного выполнения
+                  сверхзадачи. В своём стремлении улучшить пользовательский опыт
+                  мы упускаем, что сторонники тоталитаризма в науке, превозмогая
+                  сложившуюся непростую экономическую ситуацию, призваны к
+                  ответу.
+                </p>
+              </div>
+            </li>
+            <li class="faq__item">
+              <button class="faq__question btn-reset" type="button">
+                Какие сертификаты у вашего оборудования?
+              </button>
+              <div class="faq__answer">
+                <p>Ответ на вопрос о сертификатах.</p>
+              </div>
+            </li>
+            <li class="faq__item">
+              <button class="faq__question btn-reset" type="button">
+                Какие сертификаты у вашего оборудования?
+              </button>
+              <div class="faq__answer">
+                <p>Ответ на вопрос о сертификатах.</p>
+              </div>
+            </li>
+            <li class="faq__item">
+              <button class="faq__question btn-reset" type="button">
+                Какие сертификаты у вашего оборудования?
+              </button>
+              <div class="faq__answer">
+                <p>Ответ на вопрос о сертификатах.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="cta-project section">
+        <div class="container">
+          <div class="cta-banner__inner">
+            <div class="cta-banner__content">
+              <h2 class="cta-banner__title">Нужна консультация по проекту?</h2>
+              <p class="cta-banner__text">
+                Свяжемся в течение 30 минут в рабочее время и поможем с подбором
+                решения
+              </p>
+              <form class="cta-banner__form" action="#">
+                <input
+                  class="cta-banner__input input-reset"
+                  type="text"
+                  placeholder="Имя*"
+                  required
+                />
+                <input
+                  class="cta-banner__input input-reset"
+                  type="tel"
+                  placeholder="+7 (___) ___-__-__*"
+                  required
+                />
+                <div class="cta-banner__bottom">
+                  <label class="cta-banner__agree">
+                    <input type="checkbox" required />
+                    <span
+                      >Отправляя форму, вы даёте согласие на обработку
+                      <a href="#">персональных данных</a></span
+                    >
+                  </label>
+                  <button
+                    class="cta-banner__submit cta-banner__submit--white btn-reset"
+                    type="submit"
+                  >
+                    Перезвонить
+                  </button>
+                </div>
+              </form>
+            </div>
+            <div class="cta-banner__image">
+              <img
+                src="img/cta-project-bg.jpg"
+                alt="Консультация"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__col footer__col--logo">
+      <a href="/" class="footer__logo">
+        <img
+          src="img/logo.svg"
+          alt="EKOfix"
+          class="footer__logo-icon"
+          width="160"
+          height="40"
+        />
+      </a>
+      <div class="footer__contacts">
+        <a href="tel:+74950000000" class="footer__phone">+7 495 000-00-00</a>
+        <a href="mailto:info@ekofix.ru" class="footer__email">info@ekofix.ru</a>
+        <button class="footer__callback btn-reset" type="button">
+          Заказать звонок
+        </button>
+      </div>
+    </div>
+
+    <nav class="footer__col">
+      <span class="footer__col-title">Каталог</span>
+      <ul class="footer__nav list-reset">
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer__col">
+      <span class="footer__col-title">Услуги</span>
+      <ul class="footer__nav list-reset">
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer__col">
+      <span class="footer__col-title">О компании</span>
+      <ul class="footer__nav list-reset">
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer__col">
+      <span class="footer__col-title">Контакты</span>
+      <ul class="footer__nav list-reset">
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+        <li><a href="#" class="footer__link">ссылка</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <span class="footer__copy">© 2026 Ekofix Engineering</span>
+      <a href="#" class="footer__policy">Политика конфиденциальности</a>
+    </div>
+  </div>
+</footer>
+ <div class="modal" id="consultation">
+  <div class="modal__overlay">
+    <div class="modal__container">
+      <button
+        class="btn-reset modal__close"
+        aria-label="Закрыть модальное окно"
+      ></button>
+      <div class="modal__content">
+        <h2 class="modal__title">Нужна консультация?</h2>
+        <p class="modal__text">
+          Свяжемся в течение 30 минут в рабочее время и поможем с подбором
+          решения
+        </p>
+        <form class="modal__form" action="#">
+          <input
+            class="modal__input input-reset"
+            type="text"
+            placeholder="Имя*"
+            required
+          />
+          <input
+            class="modal__input input-reset"
+            type="tel"
+            placeholder="+7 (___) ___-__-__*"
+            required
+          />
+          <div class="modal__bottom">
+            <label class="modal__agree">
+              <input type="checkbox" required />
+              <span
+                >Отправляя форму, вы даёте согласие на обработку
+                <a href="#">персональных данных</a></span
+              >
+            </label>
+            <button class="modal__submit btn-reset" type="submit">
+              Получить консультацию
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+  </body>
+</html>
